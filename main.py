@@ -5,9 +5,9 @@ from pydantic import BaseModel
 import pandas as pd
 
 app = FastAPI(
-    docs_url=None,
-    redoc_url=None,
-    openapi_url=None,
+    docs_url="/docs",
+    redoc_url="/redoc",
+    openapi_url="/openapi.json",
     root_path="/api"
 )
 
